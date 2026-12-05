@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 
 import { motion } from "framer-motion";
-import monitor from "../assets/imagem/monitor-beneficios.png";
+import monitor from "../assets/imagem/monitor-beneficios.webp";
 
 const items = [
     {
