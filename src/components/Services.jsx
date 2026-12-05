@@ -33,9 +33,10 @@ function Services() {
                         text-lg text-[#655B7E]
                         max-w-3xl mx-auto mt-5
                     ">
-                        Soluções digitais desenvolvidas para fortalecer
-                        sua presença online, atrair clientes e facilitar
-                        o crescimento da sua empresa.
+                        Desenvolvemos sites profissionais, landing pages
+                        e sistemas web para empresas que desejam fortalecer
+                        sua presença digital, conquistar clientes e
+                        melhorar seus processos.
                     </p>
 
                 </div>

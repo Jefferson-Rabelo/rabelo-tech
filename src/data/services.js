@@ -8,13 +8,13 @@ import {
 export const services = [
     {
         icon: FaLaptopCode,
-        title: "Sites Profissionais",
-        desc: "Sites modernos, rápidos e responsivos para fortalecer a presença digital da sua empresa."
+        title: "Criação de Sites Profissionais",
+        desc: "Desenvolvimento de sites profissionais para empresas que desejam fortalecer sua presença digital, apresentar seus serviços e conquistar novos clientes."
     },
     {
         icon: FaRocket,
         title: "Landing Pages",
-        desc: "Páginas desenvolvidas para transformar visitantes em contatos e aumentar suas conversões."
+        desc: "Páginas desenvolvidas para divulgar produtos, serviços e campanhas, transformar visitantes em potenciais clientes e aumentar suas oportunidades de negócio."
     },
     {
         icon: FaServer,
@@ -23,7 +23,7 @@ export const services = [
     },
     {
         icon: FaLink,
-        title: "Integrações",
-        desc: "Integração com APIs, sistemas de pagamento, formulários e ferramentas externas."
+        title: "Integraçõe e APIs",
+        desc: "Integração de sistemas com APIs, meios de pagamento, formulários e ferramentas externas para conectar serviços e automatizar tarefas do seu negócio."
     }
 ];

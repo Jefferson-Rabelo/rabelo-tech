@@ -1,10 +1,14 @@
 
 import { useEffect, useState } from "react";
+import { useNavigate, useLocation } from "react-router-dom";
 import MobileMenu from "../components/MobileNenu";
 import Logo from "./Logo";
 
 function Navbar() {
     const [scrolled, setScrolled] = useState(false);
+
+    const navigate = useNavigate();
+    const location = useLocation();
 
     useEffect(() => {
         const handleScroll = () => {
@@ -19,6 +23,17 @@ function Navbar() {
             window.removeEventListener("scroll", handleScroll);
         };
     }, []);
+
+    const handleSectionNavigation = (sectionId) => {
+        if (location.pathname !== "/") {
+            navigate("/", { state: { scrollTo: sectionId } });
+            return;
+        }
+
+        document.getElementById(sectionId)?.scrollIntoView({
+            behavior: "smooth",
+        });
+    };
 
     const linkClass = `
         relative text-sm font-medium text-[#D4C9E3]
@@ -48,25 +63,49 @@ function Navbar() {
                 {/* MENU DESKTOP */}
                 <nav className="hidden lg:flex items-center gap-8">
 
-                    <a href="/#inicio" className={linkClass}>
-                        Início
-                    </a>
+                    <button
+    onClick={() => {
+        if (location.pathname !== "/") {
+            navigate("/");
+        } else {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth",
+            });
+        }
+    }}
+    className={linkClass}
+>
+    Início
+</button>
 
-                    <a href="/#servicos" className={linkClass}>
+                    <button
+                        onClick={() => handleSectionNavigation("servicos")}
+                        className={linkClass}
+                    >
                         Serviços
-                    </a>
+                    </button>
 
-                    <a href="/#projects" className={linkClass}>
+                    <button
+                        onClick={() => handleSectionNavigation("projects")}
+                        className={linkClass}
+                    >
                         Projetos
-                    </a>
+                    </button>
 
-                    <a href="/#contato" className={linkClass}>
+                    <button
+                        onClick={() => handleSectionNavigation("contato")}
+                        className={linkClass}
+                    >
                         Contato
-                    </a>
+                    </button>
 
-                    <a href="/sobre" className={linkClass}>
+                    <button
+                        onClick={() => navigate("/sobre")}
+                        className={linkClass}
+                    >
                         Sobre
-                    </a>
+                    </button>
 
                 </nav>
 
