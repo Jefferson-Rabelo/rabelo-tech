@@ -2,7 +2,6 @@
 import { FaArrowRight } from "react-icons/fa";
 import monitor from "../assets/imagem/Mockup.webp";
 import { motion } from "framer-motion";
-import { fadeUp } from "../utils/animations";
 
 function Hero() {
     return (
@@ -23,13 +22,7 @@ function Hero() {
                 <div className="grid grid-cols-1 lg:grid-cols-[0.9fr_1.1fr] gap-8 items-center">
 
                     {/* ESQUERDA - CONTEÚDO */}
-                    <motion.div
-                        variants={fadeUp}
-                        initial="hidden"
-                        whileInView="show"
-                        viewport={{ once: true }}
-                        className="text-center lg:text-left"
-                    >
+                    <div className="text-center lg:text-left">
 
                         {/* TÍTULO PRINCIPAL */}
                         <h1
@@ -69,7 +62,7 @@ function Hero() {
                             Soluções digitais desenvolvidas sob medida para o seu negócio.
                         </p>
 
-                    </motion.div>
+                    </div>
 
                     {/* DIREITA - MONITOR */}
                     <motion.div
