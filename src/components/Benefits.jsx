@@ -9,8 +9,6 @@ import {
 } from "lucide-react";
 
 import { motion } from "framer-motion";
-import monitor from "../assets/imagem/monitor-beneficios.webp";
-
 const items = [
     {
         icon: Rocket,
@@ -54,9 +52,11 @@ function Benefits() {
                         <div className="absolute w-80 h-80 bg-[#7138E8]/15 rounded-full blur-[100px]" />
 
                         <img
-                            src={monitor}
-                    alt="Exemplo de site profissional exibido em um monitor"
-                    className="relative z-10 w-[115%] max-w-none object-contain drop-shadow-[0_25px_35px_rgba(29,18,55,0.12)]"
+                            src="/images/monitor-beneficios.webp"
+                            alt="Exemplo de site profissional exibido em um monitor"
+                            className="relative z-10 w-[115%] max-w-none object-contain drop-shadow-[0_25px_35px_rgba(29,18,55,0.12)]"
+                            fetchPriority="high"
+                            decoding="async"
                         />
                     </motion.div>
 
