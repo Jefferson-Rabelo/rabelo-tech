@@ -1,6 +1,6 @@
 
 import { FaArrowRight } from "react-icons/fa";
-import monitor from "../assets/imagem/Mockup.png";
+import monitor from "../assets/imagem/Mockup.webp";
 import { motion } from "framer-motion";
 import { fadeUp } from "../utils/animations";
 

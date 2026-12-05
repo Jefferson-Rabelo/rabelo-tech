@@ -30,7 +30,7 @@ function Footer() {
                                 rel="noopener noreferrer"
                                 className="w-10 h-10 rounded-lg border border-slate-700 flex items-center justify-center text-slate-400 hover:text-sky-400 hover:border-sky-500/40 transition"
                             >
-                                <FaGithub size={20} />
+                                <FaGithub size={20} aria-hidden="true"/>
                             </a>
 
                             <a
@@ -39,7 +39,7 @@ function Footer() {
                                 rel="noopener noreferrer"
                                 className="w-10 h-10 rounded-lg border border-slate-700 flex items-center justify-center text-slate-400 hover:text-sky-400 hover:border-sky-500/40 transition"
                             >
-                                <FaLinkedin size={20} />
+                                <FaLinkedin size={20} aria-hidden="true"/>
                             </a>
 
                             <a
@@ -48,7 +48,7 @@ function Footer() {
                                 rel="noopener noreferrer"
                                 className="w-10 h-10 rounded-lg border border-slate-700 flex items-center justify-center text-slate-400 hover:text-sky-400 hover:border-sky-500/40 transition"
                             >
-                                <FaInstagram size={20} />
+                                <FaInstagram size={20} aria-hidden="true" />
                             </a>
 
                         </div>
@@ -69,7 +69,7 @@ function Footer() {
                             <li><a href="#servicos" className="hover:text-cyan-400">Serviços</a></li>
                             <li><a href="#projects" className="hover:text-cyan-400">Projetos</a></li>
                             <li><a href="#process" className="hover:text-cyan-400">Como Funciona</a></li>
-                            <li><a href="#sobre" className="hover:text-cyan-400">Sobre Mim</a></li>
+                            <li><a href="/sobre" className="hover:text-cyan-400">Sobre Mim</a></li>
                             <li><a href="#contato" className="hover:text-cyan-400">Contato</a></li>
 
                         </ul>
@@ -108,17 +108,23 @@ function Footer() {
                         <ul className="space-y-4">
 
                             <li className="flex items-center gap-3 text-slate-400">
-                                <Phone size={18} className="text-cyan-400" />
+                                <Phone size={18} 
+                                aria-hidden="true"
+                                className="text-cyan-400" />
                                 (44) 9-9984-7071
                             </li>
 
                             <li className="flex items-center gap-3 text-slate-400">
-                                <Mail size={18} className="text-cyan-400" />
-                                rabelotech@gmail.com.br
+                                <Mail size={18}
+                                aria-hidden="true"
+                                className="text-cyan-400" />
+                                rabelotecweb@gmail.com
                             </li>
 
                             <li className="flex items-center gap-3 text-slate-400">
-                                <MapPin size={18} className="text-cyan-400" />
+                                <MapPin size={18}
+                                aria-hidden="true"
+                                className="text-cyan-400" />
                                 Peabiru - PR, Brasil
                             </li>
 
@@ -137,7 +143,7 @@ function Footer() {
                 <div className="max-w-7xl mx-auto px-6 py-6">
 
                     <p className="text-center text-slate-500 text-sm">
-                        © {new Date().getFullYear()} Rabelo.Tech. Todos os direitos reservados.
+                        © {new Date().getFullYear()} RabeloTecWeb. Todos os direitos reservados.
                     </p>
 
                 </div>

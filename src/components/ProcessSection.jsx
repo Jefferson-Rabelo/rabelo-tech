@@ -73,6 +73,7 @@ function ProcessSection() {
                                     ">
                                         <Icon
                                             size={25}
+                                            aria-hidden="true"
                                             className="text-[#7138E8]"
                                         />
                                     </div>
@@ -164,7 +165,7 @@ function ProcessSection() {
                         "
                     >
                         Solicitar orçamento
-                        <CheckCircle2 size={20} />
+                        <CheckCircle2 size={20} aria-hidden="true" />
                     </a>
 
                 </div>

@@ -63,10 +63,10 @@ function Navbar() {
                 {/* MENU DESKTOP */}
                 <nav className="hidden lg:flex items-center gap-8">
 
-                    <button
+                   <button
     onClick={() => {
         if (location.pathname !== "/") {
-            navigate("/");
+            navigate("/", { state: { scrollTo: "inicio" } });
         } else {
             window.scrollTo({
                 top: 0,

@@ -35,7 +35,7 @@ function WhyChoose() {
 
                     <h2 className="text-4xl md:text-5xl font-bold text-white mt-4">
                         Por que escolher a
-                        <span className="text-[#B99AFB]"> Rabelo.Tec?</span>
+                        <span className="text-[#B99AFB]"> RabeloTec?</span>
                     </h2>
 
                     <p className="text-[#C4BBD6] text-lg max-w-2xl mx-auto mt-5">

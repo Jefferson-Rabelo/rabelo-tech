@@ -74,6 +74,7 @@ function Faq() {
                                 type="button"
                                 onClick={() => setOpen(open === index ? null : index)}
                                 aria-expanded={open === index}
+                                aria-controls={`faq-answer-${index}`}
                                 className="w-full p-6 flex justify-between items-center gap-4 text-left"
                             >
                                 <h3 className="font-semibold text-[#1D1237] text-base md:text-lg">
@@ -82,6 +83,8 @@ function Faq() {
 
                                 <ChevronDown
                                     size={22}
+                                    aria-hidden="true"
+                                    id={`faq-answer-${index}`}
                                     className={`shrink-0 transition-transform duration-300
                                         ${open === index
                                             ? "rotate-180 text-[#7138E8]"

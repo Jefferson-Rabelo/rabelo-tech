@@ -1,19 +1,37 @@
 
 import { useState } from "react";
+import { useNavigate, useLocation } from "react-router-dom";
 import { FaBars, FaTimes, FaArrowRight } from "react-icons/fa";
 import { motion, AnimatePresence } from "framer-motion";
 
 function MobileMenu() {
     const [open, setOpen] = useState(false);
 
+    const navigate = useNavigate();
+    const location = useLocation();
+
     const closeMenu = () => {
         setOpen(false);
+    };
+
+    const handleNavigation = (sectionId) => {
+        closeMenu();
+
+        if (location.pathname !== "/") {
+            navigate("/", { state: { scrollTo: sectionId } });
+            return;
+        }
+
+        document.getElementById(sectionId)?.scrollIntoView({
+            behavior: "smooth",
+        });
     };
 
     const linkClass = `
         px-4 py-3.5 rounded-xl
         text-[#D4C9E3]
         font-medium
+        text-left
         hover:text-white
         hover:bg-[#7138E8]/20
         active:bg-[#7138E8]/30
@@ -83,45 +101,48 @@ function MobileMenu() {
                         {/* LINKS */}
                         <nav className="px-3 pb-3 flex flex-col gap-1">
 
-                            <a
-                                href="/#inicio"
-                                onClick={closeMenu}
+                            <button
+                                type="button"
+                                onClick={() => handleNavigation("inicio")}
                                 className={linkClass}
                             >
                                 Início
-                            </a>
+                            </button>
 
-                            <a
-                                href="/#servicos"
-                                onClick={closeMenu}
+                            <button
+                                type="button"
+                                onClick={() => handleNavigation("servicos")}
                                 className={linkClass}
                             >
                                 Serviços
-                            </a>
+                            </button>
 
-                            <a
-                                href="/#projects"
-                                onClick={closeMenu}
+                            <button
+                                type="button"
+                                onClick={() => handleNavigation("projects")}
                                 className={linkClass}
                             >
                                 Projetos
-                            </a>
+                            </button>
 
-                            <a
-                                href="/sobre"
-                                onClick={closeMenu}
+                            <button
+                                type="button"
+                                onClick={() => {
+                                    closeMenu();
+                                    navigate("/sobre");
+                                }}
                                 className={linkClass}
                             >
                                 Sobre
-                            </a>
+                            </button>
 
-                            <a
-                                href="/#contato"
-                                onClick={closeMenu}
+                            <button
+                                type="button"
+                                onClick={() => handleNavigation("contato")}
                                 className={linkClass}
                             >
                                 Contato
-                            </a>
+                            </button>
 
                         </nav>
 
@@ -149,7 +170,7 @@ function MobileMenu() {
                                 "
                             >
                                 Solicitar orçamento
-                                <FaArrowRight size={14} />
+                                <FaArrowRight size={14} aria-hidden="true" />
                             </a>
                         </div>
 

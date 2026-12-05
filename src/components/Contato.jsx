@@ -39,6 +39,7 @@ function Contato() {
                     >
                         <Phone
                             size={28}
+                            aria-hidden="true"
                             className="text-[#B99AFB] mx-auto mb-5 group-hover:scale-110 transition-transform"
                         />
 
@@ -53,11 +54,12 @@ function Contato() {
 
                     {/* E-MAIL */}
                     <a
-                        href="mailto:SEUEMAIL@rabelotech.com.br"
+                        href="mailto:rabelotecweb@.com.br"
                         className="group bg-[#281B45] border border-white/10 rounded-2xl p-7 hover:border-[#A47AF5]/50 hover:-translate-y-2 transition-all duration-300"
                     >
                         <Mail
                             size={28}
+                            aria-hidden="true"
                             className="text-[#B99AFB] mx-auto mb-5 group-hover:scale-110 transition-transform"
                         />
 
@@ -66,7 +68,7 @@ function Contato() {
                         </h3>
 
                         <p className="text-[#C4BBD6]">
-                            @rabelotech.com.br
+                            @rabelotecweb.com.br
                         </p>
                     </a>
 
@@ -74,6 +76,7 @@ function Contato() {
                     <div className="group bg-[#281B45] border border-white/10 rounded-2xl p-7 hover:border-[#A47AF5]/50 hover:-translate-y-2 transition-all duration-300">
                         <MapPin
                             size={28}
+                            aria-hidden="true"
                             className="text-[#B99AFB] mx-auto mb-5 group-hover:scale-110 transition-transform"
                         />
 
@@ -96,7 +99,7 @@ function Contato() {
                     className="inline-flex items-center justify-center gap-3 px-9 py-4 rounded-xl bg-[#7138E8] text-white font-semibold hover:bg-[#6028D0] hover:-translate-y-1 shadow-lg shadow-purple-500/20 transition-all duration-300"
                 >
                     Solicitar orçamento
-                    <ArrowRight size={20} />
+                    <ArrowRight size={20} aria-hidden="true"/>
                 </a>
 
             </div>

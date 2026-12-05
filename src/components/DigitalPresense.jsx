@@ -7,7 +7,7 @@ import {
 } from "lucide-react";
 
 import { motion } from "framer-motion";
-import celularSite from "../assets/imagem/celular-site-cafe.png";
+import celularSite from "../assets/imagem/celular-site-cafe.webp";
 
 const benefits = [
     {
@@ -88,6 +88,7 @@ function DigitalPresence() {
                                         ">
                                             <Icon
                                                 size={24}
+                                                aria-hidden="true"
                                                 className="text-[#7138E8]"
                                             />
                                         </div>
@@ -129,7 +130,7 @@ function DigitalPresence() {
                             "
                         >
                             Quero ter meu site
-                            <Check size={20} />
+                            <Check size={20} aria-hidden="true"/>
                         </a>
 
                     </motion.div>

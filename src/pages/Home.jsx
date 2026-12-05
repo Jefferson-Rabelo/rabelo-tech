@@ -19,18 +19,20 @@ function Home() {
     const location = useLocation();
 
     useEffect(() => {
-        const sectionId = location.state?.scrollTo;
+    const sectionId = location.state?.scrollTo;
 
-        if (sectionId) {
-            const timer = setTimeout(() => {
-                document.getElementById(sectionId)?.scrollIntoView({
-                    behavior: "smooth",
-                });
-            }, 100);
+    if (sectionId) {
+        const timer = setTimeout(() => {
+            document.getElementById(sectionId)?.scrollIntoView({
+                behavior: "smooth",
+            });
 
-            return () => clearTimeout(timer);
-        }
-    }, [location]);
+            window.history.replaceState({}, document.title);
+        }, 300);
+
+        return () => clearTimeout(timer);
+    }
+}, [location]);
 
     return (
         <>
