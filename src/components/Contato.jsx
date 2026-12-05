@@ -54,7 +54,7 @@ function Contato() {
 
                     {/* E-MAIL */}
                     <a
-                        href="mailto:rabelotecweb@.com.br"
+                        href="mailto:rabelotecweb@gmail.com"
                         className="group bg-[#281B45] border border-white/10 rounded-2xl p-7 hover:border-[#A47AF5]/50 hover:-translate-y-2 transition-all duration-300"
                     >
                         <Mail
@@ -68,7 +68,7 @@ function Contato() {
                         </h3>
 
                         <p className="text-[#C4BBD6]">
-                            @rabelotecweb.com.br
+                            rabelotecweb@gmail.com
                         </p>
                     </a>
 

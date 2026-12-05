@@ -167,9 +167,9 @@ function Pricing() {
 
                             {/* VALOR */}
                             <div className="mb-8 pb-8 border-b border-white/10">
-                                <h4 className="text-3xl font-bold text-white">
+                                <p className="text-3xl font-bold text-white">
                                     {plan.price}
-                                </h4>
+                                </p>    
 
                                 <div className="mt-3 flex items-center gap-2 text-[#A99CBD] text-sm">
                                     <Clock3 size={15} />

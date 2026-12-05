@@ -84,7 +84,6 @@ function Faq() {
                                 <ChevronDown
                                     size={22}
                                     aria-hidden="true"
-                                    id={`faq-answer-${index}`}
                                     className={`shrink-0 transition-transform duration-300
                                         ${open === index
                                             ? "rotate-180 text-[#7138E8]"
@@ -96,6 +95,7 @@ function Faq() {
                             <AnimatePresence initial={false}>
                                 {open === index && (
                                     <motion.div
+                                    id={`faq-answer-${index}`}
                                         initial={{ height: 0, opacity: 0 }}
                                         animate={{ height: "auto", opacity: 1 }}
                                         exit={{ height: 0, opacity: 0 }}

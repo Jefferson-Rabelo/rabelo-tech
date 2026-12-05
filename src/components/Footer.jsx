@@ -1,3 +1,4 @@
+
 import { Mail, Phone, MapPin } from "lucide-react";
 import { FaGithub, FaLinkedin, FaInstagram } from "react-icons/fa";
 import Logo from "./Logo";
@@ -18,7 +19,7 @@ function Footer() {
                             <Logo />
                         </div>
 
-                        <p className="text-slate-400 leading-relaxed mb-6">
+                        <p className="text-slate-300 leading-relaxed mb-6">
                             Desenvolvemos sites, landing pages e sistemas web para empresas que desejam fortalecer sua presença digital e atrair mais clientes.
                         </p>
 
@@ -28,25 +29,28 @@ function Footer() {
                                 href="https://github.com/Jefferson-Rabelo"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="w-10 h-10 rounded-lg border border-slate-700 flex items-center justify-center text-slate-400 hover:text-sky-400 hover:border-sky-500/40 transition"
+                                aria-label="Visitar GitHub da RabeloTec"
+                                className="w-10 h-10 rounded-lg border border-slate-700 flex items-center justify-center text-slate-300 hover:text-sky-400 hover:border-sky-500/40 transition"
                             >
-                                <FaGithub size={20} aria-hidden="true"/>
+                                <FaGithub size={20} aria-hidden="true" />
                             </a>
 
                             <a
                                 href="https://www.linkedin.com/in/jefferson-rabelo-70098b262/"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="w-10 h-10 rounded-lg border border-slate-700 flex items-center justify-center text-slate-400 hover:text-sky-400 hover:border-sky-500/40 transition"
+                                aria-label="Visitar LinkedIn da RabeloTec"
+                                className="w-10 h-10 rounded-lg border border-slate-700 flex items-center justify-center text-slate-300 hover:text-sky-400 hover:border-sky-500/40 transition"
                             >
-                                <FaLinkedin size={20} aria-hidden="true"/>
+                                <FaLinkedin size={20} aria-hidden="true" />
                             </a>
 
                             <a
                                 href="https://www.instagram.com/jefferson_rabelloo"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="w-10 h-10 rounded-lg border border-slate-700 flex items-center justify-center text-slate-400 hover:text-sky-400 hover:border-sky-500/40 transition"
+                                aria-label="Visitar Instagram da RabeloTec"
+                                className="w-10 h-10 rounded-lg border border-slate-700 flex items-center justify-center text-slate-300 hover:text-sky-400 hover:border-sky-500/40 transition"
                             >
                                 <FaInstagram size={20} aria-hidden="true" />
                             </a>
@@ -59,11 +63,11 @@ function Footer() {
 
                     <div>
 
-                        <h4 className="text-white font-semibold mb-5">
+                        <h2 className="text-white font-semibold mb-5">
                             Navegação
-                        </h4>
+                        </h2>
 
-                        <ul className="space-y-3 text-slate-400">
+                        <ul className="space-y-3 text-slate-300">
 
                             <li><a href="#inicio" className="hover:text-cyan-400">Início</a></li>
                             <li><a href="#servicos" className="hover:text-cyan-400">Serviços</a></li>
@@ -80,11 +84,11 @@ function Footer() {
 
                     <div>
 
-                        <h4 className="text-white font-semibold mb-5">
+                        <h2 className="text-white font-semibold mb-5">
                             Serviços
-                        </h4>
+                        </h2>
 
-                        <ul className="space-y-3 text-slate-400">
+                        <ul className="space-y-3 text-slate-300">
 
                             <li>Criação de Sites</li>
                             <li>Landing Pages</li>
@@ -101,30 +105,36 @@ function Footer() {
 
                     <div>
 
-                        <h4 className="text-white font-semibold mb-5">
+                        <h2 className="text-white font-semibold mb-5">
                             Contato
-                        </h4>
+                        </h2>
 
                         <ul className="space-y-4">
 
-                            <li className="flex items-center gap-3 text-slate-400">
-                                <Phone size={18} 
-                                aria-hidden="true"
-                                className="text-cyan-400" />
+                            <li className="flex items-center gap-3 text-slate-300">
+                                <Phone
+                                    size={18}
+                                    aria-hidden="true"
+                                    className="text-cyan-400"
+                                />
                                 (44) 9-9984-7071
                             </li>
 
-                            <li className="flex items-center gap-3 text-slate-400">
-                                <Mail size={18}
-                                aria-hidden="true"
-                                className="text-cyan-400" />
+                            <li className="flex items-center gap-3 text-slate-300">
+                                <Mail
+                                    size={18}
+                                    aria-hidden="true"
+                                    className="text-cyan-400"
+                                />
                                 rabelotecweb@gmail.com
                             </li>
 
-                            <li className="flex items-center gap-3 text-slate-400">
-                                <MapPin size={18}
-                                aria-hidden="true"
-                                className="text-cyan-400" />
+                            <li className="flex items-center gap-3 text-slate-300">
+                                <MapPin
+                                    size={18}
+                                    aria-hidden="true"
+                                    className="text-cyan-400"
+                                />
                                 Peabiru - PR, Brasil
                             </li>
 
@@ -142,7 +152,7 @@ function Footer() {
 
                 <div className="max-w-7xl mx-auto px-6 py-6">
 
-                    <p className="text-center text-slate-500 text-sm">
+                    <p className="text-center text-slate-300 text-sm">
                         © {new Date().getFullYear()} RabeloTecWeb. Todos os direitos reservados.
                     </p>
 

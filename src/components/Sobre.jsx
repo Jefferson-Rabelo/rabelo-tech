@@ -42,9 +42,11 @@ function Sobre() {
                                     justify-center
                                 "
                             >
-                                <span className="text-slate-500">
-                                    Sua foto aqui
-                                </span>
+                                <img
+                                    src="/images/sua-foto.webp"
+                                    alt="Jefferson Rabelo, desenvolvedor web da RabeloTec"
+                                    className="w-full h-full object-cover rounded-3xl"
+                                />
                             </div>
                         </div>
 
