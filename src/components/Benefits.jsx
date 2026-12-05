@@ -43,14 +43,8 @@ function Benefits() {
                 <div className="grid lg:grid-cols-2 gap-12 xl:gap-16 items-center">
 
                     {/* MONITOR */}
-                    <motion.div
-                        initial={{ opacity: 0, x: -40 }}
-                        whileInView={{ opacity: 1, x: 0 }}
-                        transition={{ duration: 0.8 }}
-                        viewport={{ once: true }}
-                            className="relative flex items-center justify-center lg:-translate-y-8 lg:-ml-12"                    >
-                        <div className="absolute w-80 h-80 bg-[#7138E8]/15 rounded-full blur-[100px]" />
-
+                    
+                    <div className="relative flex items-center justify-center lg:-translate-y-8 lg:-ml-12">
                         <img
                             src="/images/monitor-beneficios.webp"
                             alt="Exemplo de site profissional exibido em um monitor"
@@ -58,7 +52,8 @@ function Benefits() {
                             fetchPriority="high"
                             decoding="async"
                         />
-                    </motion.div>
+                        </div>
+                    
 
                     {/* CONTEÚDO */}
                     <motion.div
