@@ -36,7 +36,7 @@ function Benefits() {
     return (
 <section className="relative overflow-hidden bg-[#F9F8FD] py-14 lg:py-16">
             {/* Efeito decorativo */}
-            <div className="absolute top-20 left-0 w-72 h-72 bg-[#7138E8]/10 rounded-full blur-[120px] pointer-events-none" />
+            <div className="absolute top-20 left-0 w-72 h-72 bg-[#7138E8]/10 rounded-full pointer-events-none" />
 
             <div className="relative z-10 max-w-7xl mx-auto px-6">
 
@@ -48,7 +48,7 @@ function Benefits() {
                         <img
                             src="/images/monitor-beneficios.webp"
                             alt="Exemplo de site profissional exibido em um monitor"
-                            className="relative z-10 w-[115%] max-w-none object-contain drop-shadow-[0_25px_35px_rgba(29,18,55,0.12)]"
+                            className="relative z-10 w-[115%] max-w-none object-contain"
                             fetchPriority="high"
                             decoding="async"
                         />
