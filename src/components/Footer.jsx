@@ -153,7 +153,7 @@ function Footer() {
                 <div className="max-w-7xl mx-auto px-6 py-6">
 
                     <p className="text-center text-slate-300 text-sm">
-                        © {new Date().getFullYear()} RabeloTecWeb. Todos os direitos reservados.
+                        © {new Date().getFullYear()} RabeloTec. Todos os direitos reservados.
                     </p>
 
                 </div>
